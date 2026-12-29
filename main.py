@@ -75,7 +75,7 @@
 #     # exchangeType: 1 = NSE_CM, 2 = NSE_FO, 3 = BSE_CM, 4 = BSE_FO, 5 = MCX_FO
 #     # mode: 1 = LTP, 2 = QUOTE, 3 = SNAP_QUOTE
 #     token_list = [
-#         {"exchangeType": 1, "tokens": ["2885", "1594"]}
+#         {"exchangeType": 1, "tokens": ["10666", "18391", "324" ,"1997","438","9599","7406"]}
 #     ]
 #     correlation_id = "stream_01"
 #     latest_prices = {}

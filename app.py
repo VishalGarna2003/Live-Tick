@@ -93,7 +93,7 @@ def start__ws():
     jwt_token = session["data"]["jwtToken"]
     feed_token = smart_api.getfeedToken()
 
-    token_list = [{"exchangeType": 1, "tokens": ["2885", "1594", "1333"]}]
+    token_list = [{"exchangeType": 1, "tokens": ["10666", "18391", "324" ,"1997","438","9599","7406"]}]
     sws = SmartWebSocketV2(jwt_token, API_KEY, CLIENT_CODE, feed_token)
 
     def on_open(wsapp):
